@@ -1,0 +1,19 @@
+{
+  "name": "princess-portfolio",
+  "version": "1.0.0",
+  "description": "Princess Diaries themed portfolio with a Groq-powered AI chatbot.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Kshirabdhi Tanaya",
+  "license": "ISC"
+}
